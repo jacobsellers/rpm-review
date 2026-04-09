@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pkl
+
+# Environments
+.venv/
+venv/
+env/
+
+# Data
+*.csv
+*.netcdf
+*.npy
+*.tsv
+*.xlsx
+*.h5
+*.zip
+
+# Pictures
+*.jpg
+*.jpeg
+*.png
+*.pdf
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Other
+.vscode/
+README_template.md
+
+# Directories
+cns_poster/
+figs/math_psych/
+math_psych
+ssms/
+dmc_free/
