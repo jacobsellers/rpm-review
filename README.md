@@ -1,4 +1,4 @@
-# Modeling temporal dynamics of cognitive control
+# Modeling the temporal dynamics of cognitive control
 
 This repository contains the code/notebooks associated with a review of the response preparation model.
 
